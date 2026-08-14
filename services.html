@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Food Menu Website</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+header{
+    background:red;
+    color:white;
+    padding:20px;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:30px;
+    font-weight:bold;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:18px;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:black;
+}
+
+.hero{
+    height:350px;
+    background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+    url("https://images.unsplash.com/photo-1486006920555-c77dcf18193c?auto=format&fit=crop&w=1600&q=80");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:red;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:50px;
+}
+
+.menu{
+    padding:50px;
+    text-align:center;
+}
+
+.menu h2{
+    color:red;
+    margin-bottom:30px;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.card{
+    width:280px;
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 5px 10px rgba(0,0,0,.2);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.card h3{
+    margin:15px;
+}
+
+.card p{
+    color:#555;
+    padding:0 15px;
+}
+
+.price{
+    color:rgb(255, 0, 200);
+    font-size:22px;
+    font-weight:bold;
+    margin:15px;
+}
+
+button{
+    background:red;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    margin-bottom:20px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:black;
+}
+
+footer{
+    background:red;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<nav>
+<div class="logo">Bike Tyres</div>
+
+<ul>
+<li><a href="home.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="contact1.html">Contact</a></li>
+</ul>
+
+</nav>
+</header>
+
+<section class="hero">
+<div>
+<h1>Welcome to Tyre Zone</h1>
+<p>Orignal Tyre 6 months Warranty Virity Services,Atlas Honda,Panther.</p>
+</div>
+</section>
+
+<section class="menu">
+
+<h2>Orignal Tyre</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="cheetah.jpg">
+<h3>Services Tyre</h3>
+<p>
+8PLY Tyre CD70
+,
+Services cheetah Tyre
+,
+CD70 Road Grip
+,
+CD70 Tube
+,
+CD70 Tyre
+,
+Services CD70 Tyre Set
+,
+Motorcycle Tube CD70
+,
+Rear Tyre CD70
+Brand:
+Services cheetah</p>
+<div class="price">Rs. 3150</div>
+<button>Order Now</button>
+</div>
+
+<div class="card">
+<img src="honda.jpg">
+<h3>Atlas Honda Tyre</h3>
+<p>
+6PLY Tyre CD70
+,
+Atlas Honda Tyre
+,
+CD70 Road Grip
+,
+CD70 Tube
+,
+CD70 Tyre
+,
+Honda CD70 Tyre Set
+,
+Motorcycle Tube CD70
+,
+Rear Tyre CD70
+Brand:
+Atlas Honda</p>
+<div class="price">Rs. 2350</div>
+<button>Order Now</button>
+</div>
+
+<div class="card">
+<img src="panther.jpg">
+<h3>Panther Tyre</h3>
+<p>
+6PLY Tyre CD70
+,
+Panther Tyre
+,
+CD70 Road Grip
+,
+CD70 Tube
+,
+CD70 Tyre
+,
+Panther CD70 Tyre Set
+,
+Motorcycle Tube CD70
+,
+Rear Tyre CD70
+Brand:
+Panther</p>
+<div class="price">Rs. 2850</div>
+<button>Order Now</button>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+    <p> SAP Services,Atlas Honda,Panther <br> Phone No +023208373
+    <br> Address : Near Dilpasand Shop Mean Ranchuline Karachi.</p>
+</footer>
+
+</body>
+</html>
